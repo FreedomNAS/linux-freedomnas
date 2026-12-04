@@ -1,7 +1,7 @@
 pkgbase=linux-freedomnas
 pkgver=6.18.66
-pkgrel=2
-_zfsver=2.4.4
+pkgrel=3
+_zfsver=2.4.5
 pkgdesc='FreedomNAS LTS Linux with OpenZFS'
 url='https://github.com/FreedomNAS'
 arch=(
@@ -52,7 +52,7 @@ validpgpkeys=(
 )
 sha256sums=('ec20b4abccab56c0656ae93aa869d650b3436edb6a88cf557b66fb44911811a9'
             'SKIP'
-            '2a3c70d55a37cc71618a95a60e81ad66530201eb118d37741dc92efcf848c8b1'
+            'd67b9492c4457e0825fe9265e5a5fd4d7563b0d0a75ca91e5bcf9674f1d3dfec'
             'SKIP'
             'fc4525901142589d4bf7d2b8d1bc474647bff879e610147cd3498eca935a2289'
             'a5497e9e0a47a581cf7d259419b1ede98096512d2e671222caf59a06816c9167'
