@@ -1,5 +1,5 @@
 pkgbase=linux-freedomnas
-pkgver=6.18.67
+pkgver=6.18.68
 pkgrel=1
 _zfsver=2.4.5
 pkgdesc='FreedomNAS LTS Linux with OpenZFS'
@@ -50,7 +50,7 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E
   4F3BA9AB6D1F8D683DC2DFB56AD860EED4598027
 )
-sha256sums=('5101aecb9198c8153f6915b5f5186333b8e5f01b7f19ae465f39c14dc3a0a54c'
+sha256sums=('9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b'
             'SKIP'
             'd67b9492c4457e0825fe9265e5a5fd4d7563b0d0a75ca91e5bcf9674f1d3dfec'
             'SKIP'
@@ -58,7 +58,7 @@ sha256sums=('5101aecb9198c8153f6915b5f5186333b8e5f01b7f19ae465f39c14dc3a0a54c'
             'a5497e9e0a47a581cf7d259419b1ede98096512d2e671222caf59a06816c9167'
             '44caa7c6a79055539f16ab118bece58934cdf93557643a50017634366c864b91'
             '7c1f483d83231008aa60123e0262807299242271846ad60bafc1f80400a0f84c')
-sha256sums_x86_64=('97daf031987d101e996715376de23e7ffbe56d47157252adae39013017e70a9c')
+sha256sums_x86_64=('a0eafe40e2feaa91e96e3ca5337297b7b2d52b483ccfee8ac321d6758c9ffa36')
 
 export KBUILD_BUILD_HOST=freedomnas
 export KBUILD_BUILD_USER=$pkgbase
