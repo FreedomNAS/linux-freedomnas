@@ -1,5 +1,5 @@
 pkgbase=linux-freedomnas
-pkgver=6.18.70
+pkgver=6.18.71
 pkgrel=1
 _zfsver=2.4.5
 pkgdesc='FreedomNAS LTS Linux with OpenZFS'
@@ -50,7 +50,7 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E
   4F3BA9AB6D1F8D683DC2DFB56AD860EED4598027
 )
-sha256sums=('92226180b2aebb92a50e71842f84d94d032ac5bbca38adbb9fd975ddeba4c31c'
+sha256sums=('d11c81147c62c5e79497a5b21c53e157cc76ffca768b677f52d8433664896536'
             'SKIP'
             'd67b9492c4457e0825fe9265e5a5fd4d7563b0d0a75ca91e5bcf9674f1d3dfec'
             'SKIP'
